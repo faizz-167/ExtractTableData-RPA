@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome RPA & Automation Case Studies  UiPath",
+  "Type": "App",
+  "Id": "qIOs3X6hn0GO24WKbdDGIA",
+  "Reference": "P5YEYP9KHUatinE7ZdMbBw/qIOs3X6hn0GO24WKbdDGIA",
+  "Created": "2025-08-26T02:48:11.4715103Z",
+  "Updated": "2025-08-26T02:48:11.4715103Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
